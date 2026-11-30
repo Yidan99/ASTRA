@@ -1,0 +1,10 @@
+name: mvseg-region
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8.19
+  - pip
+  - cudatoolkit=11.3
+  - pip:
+      - -r requirements.txt
