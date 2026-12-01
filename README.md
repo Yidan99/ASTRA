@@ -66,3 +66,24 @@ python compare.py "$MVSEG_RUN/evaluation_val" \
 Run `python -m unittest discover -s tests -v` from the repository root. The region and attention tests require CUDA and CuPy.
 
 [Experiment protocol](docs/PROTOCOL.md) · [Test coverage](docs/TESTING.md) · [Acknowledgments](ACKNOWLEDGMENTS.md) · [中文说明](README_zh.md)
+
+
+## Citation
+
+If you find ASTRA useful in your research, please cite our paper.
+
+```bibtex
+@article{SHEN2027135812,
+  title = {Adaptive spatial-temporal augmentation for critical regions in semantic segmentation},
+  journal = {Neurocomputing},
+  volume = {714},
+  pages = {135812},
+  year = {2027},
+  issn = {0925-2312},
+  doi = {10.1016/j.neucom.2026.135812},
+  url = {https://www.sciencedirect.com/science/article/pii/S0925231226032108},
+  author = {Yidan Shen and Yu Wen and Aamir Bader Shah and Xin Fu and Renjie Hu},
+  keywords = {Image segmentation, Video segmentation, Spatial-temporal, Sparse cross-attention},
+  abstract = {Semantic segmentation is often challenged by occlusions, ambiguous boundaries, and poor lighting conditions when relying on a single frame. While processing auxiliary views can provide valuable spatial–temporal information, doing so naively often introduces significant computational overhead. To tackle this problem, we propose ASTRA: Adaptive Spatial–Temporal Region Augmentation—a fast, low-cost add-on module for integrating auxiliary views to enhance single-frame semantic segmentation. ASTRA’s Critical Region Localizer identifies low-confidence, high-uncertainty regions by computing the KL divergence of the segmentation probability distributions. ASTRA then adaptively fuses spatial–temporal information from auxiliary views using a Collaborative Spatial-Temporal Enhancer, which employs sparse attention to refine only those critical regions selectively. To further improve efficiency, we apply a shape-regularized Felzenszwalb algorithm to divide the critical regions into small masks and further reduce the computation required for sparse attention updates. Therefore, ASTRA is both efficient and cost-effective. As a result, ASTRA significantly boosts single-frame segmentation performance, on average improving mIoU by 0.1138 and accuracy by 7.5%, with only a 16.1% increase in runtime. Furthermore, ASTRA can be seamlessly integrated into most existing 2D segmentation architectures when auxiliary inputs are available, making it well-suited for applications such as autonomous driving, robotics, and scene monitoring. Code is available at: https://github.com/Yidan99/ASTRA.}
+}
+```
